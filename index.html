@@ -19,6 +19,7 @@
 <!-- <link rel="canonical" href="https://[домен сайта]/"> -->
 <link rel="preload" href="fonts/Lora-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/NunitoSans-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="media/yurt.jpg" as="image">
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="vendor/system.css">
 <link rel="stylesheet" href="vendor/motion.css">
@@ -97,13 +98,13 @@
 </div>
 
 <main id="main">
-  <!-- HERO: the dombra drawn in points (js/dombra.js) with the saying over it; the photograph shows if WebGL is missing -->
+  <!-- HERO: the yurt's shanyrak with the sun coming in, the saying beside it (laptop) or over its dark foot (phone) -->
   <section class="hero-d" id="top" data-enter aria-labelledby="hero-h">
-    <div class="hero-d__media hero-d__media--art">
-      <img class="hero-d__fallback" src="media/hero.jpg" alt="" width="2400" height="1350" fetchpriority="high">
-      <canvas class="dombra" data-dombra aria-hidden="true"></canvas>
+    <div class="hero-d__media hero-d__media--yurt">
+      <img class="yurt__bg" src="media/yurt-blur.jpg" alt="" aria-hidden="true" width="480" height="860">
+      <img class="yurt__photo" src="media/yurt.jpg" alt="Киіз үйдің шаңырағы, ішке күн сәулесі түсіп тұр" data-i18n-attr="alt:hero_alt" width="715" height="1280" fetchpriority="high">
       <figure class="hero-quote">
-        <blockquote lang="kk"><p>Нағыз қазақ — қазақ емес,<br>нағыз қазақ — домбыра.</p></blockquote>
+        <blockquote lang="kk"><p>Нағыз Қазақ — Қазақ емес,<br>нағыз Қазақ — домбыра.</p></blockquote>
         <figcaption class="hero-quote__tr" data-i18n="quote_tr"></figcaption>
       </figure>
     </div>
@@ -297,7 +298,6 @@
 <script src="js/texts.js"></script>
 <script src="js/i18n.js"></script>
 <script type="module" src="js/app.js"></script>
-<script src="js/dombra.js" defer></script>
 <script type="module" src="vendor/motion.js"></script>
 </body>
 </html>
