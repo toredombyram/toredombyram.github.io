@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="kk" data-type="place" data-radius="soft" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Tore.Dombyram: домбыра сабақтары Астанада</title>
+<meta name="description" content="Төре домбыра мектебі, Астана: тегін онлайн бейнесабақ және алғашқы сабаққа тіркелу. Отырар көшесі, 4/3.">
+<meta name="site-kind" content="other"><meta name="page-type" content="place"><meta name="page-kind" content="place">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tore.Dombyram: домбыра сабақтары Астанада">
+<meta property="og:description" content="Тегін онлайн сабақ және алғашқы сабаққа тіркелу.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f6f1e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#120e0b" media="(prefers-color-scheme: dark)">
+<!-- <link rel="canonical" href="https://[домен сайта]/"> -->
+<link rel="preload" href="fonts/Lora-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/NunitoSans-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="vendor/system.css">
+<link rel="stylesheet" href="vendor/motion.css">
+<link rel="stylesheet" href="vendor/icon.css">
+<link rel="stylesheet" href="css/page.css">
+<!-- the theme, the language and the hero's entrance before the first paint (no inline script: CSP) -->
+<script src="content.js"></script>
+<script src="js/head.js"></script>
+</head>
+<!-- type: place (a dombra school people come to; it teaches in its own room)
+     deal: palette paper-grey-brass dealt, replaced by the client's own colours through brand (the lesson film is dark
+     walnut and a beam of warm light, so the page takes its walnut and brass: cream ground by day, the film's dark room by
+     night); type lora (Lora / Nunito Sans: the dealt work-sans and besley have no Kazakh letters), radius soft (the brief
+     asks for cosy), buttons solid, mark ring
+     moments: the hero's entrance; the lesson film opens in the page's own player -->
+<body>
+<header class="topbar" data-topbar>
+  <div class="wrap topbar__in">
+    <a class="skip-link" href="#main" data-i18n="skip">Мазмұнға өту</a>
+    <a class="brand" href="#top" aria-label="Tore.Dombyram">
+      <span class="brand__mark" aria-hidden="true"></span><span class="brand__name">Tore<span class="brand__dot">.</span>Dombyram</span>
+    </a>
+    <nav class="topbar__links" aria-label="Main" data-i18n-attr="aria-label:nav_label">
+      <a class="topbar__link" href="#lesson" data-i18n="nav_lesson">Тегін сабақ</a>
+      <a class="topbar__link" href="#offline" data-i18n="nav_first">Алғашқы сабақ</a>
+      <a class="topbar__link" href="#tariffs" data-i18n="nav_tariffs">Тарифтер</a>
+      <a class="topbar__link" href="#visit" data-i18n="nav_address">Мекенжай</a>
+    </nav>
+    <div class="topbar__tools">
+      <div class="lang" role="group" aria-label="Тіл / Язык">
+        <button class="lang__btn" type="button" data-lang-set="kk" aria-pressed="true">ҚАЗ</button>
+        <button class="lang__btn" type="button" data-lang-set="ru" aria-pressed="false">РУС</button>
+      </div>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" data-menu-open data-i18n-attr="aria-label:menu_open" aria-label="Мәзірді ашу">
+        <span class="menu-btn__lines" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- the menu: the lessons, tariffs, address, the theme, the language and every account -->
+<div class="sheet" id="menu" hidden data-menu>
+  <div class="sheet__scrim" data-menu-close></div>
+  <div class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="menu-h">
+    <div class="sheet__head">
+      <p class="sheet__title" id="menu-h" data-i18n="menu_title">Мәзір</p>
+      <button class="icon-btn" type="button" data-menu-close data-i18n-attr="aria-label:menu_close" aria-label="Жабу">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <nav class="sheet__nav" aria-labelledby="menu-h">
+      <a href="#lesson" data-menu-link><span data-i18n="nav_lesson">Тегін сабақ</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+      <a href="#offline" data-menu-link><span data-i18n="nav_first">Алғашқы сабақ</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+      <a href="#tariffs" data-menu-link><span data-i18n="nav_tariffs">Тарифтер</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+      <a href="#visit" data-menu-link><span data-i18n="nav_address">Мекенжай</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+    </nav>
+    <div class="sheet__group" data-theme-group>
+      <p class="sheet__label" id="theme-l" data-i18n="menu_theme">Тақырып</p>
+      <div class="seg" role="radiogroup" aria-labelledby="theme-l">
+        <button type="button" role="radio" class="seg__btn" data-theme-set="auto" aria-checked="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/></svg><span data-i18n="theme_auto">Жүйе</span></button>
+        <button type="button" role="radio" class="seg__btn" data-theme-set="light" aria-checked="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4"/></svg><span data-i18n="theme_light">Ақ</span></button>
+        <button type="button" role="radio" class="seg__btn" data-theme-set="dark" aria-checked="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.5A9 9 0 1 1 11.5 3a7 7 0 0 0 9.5 9.5z"/></svg><span data-i18n="theme_dark">Қара</span></button>
+      </div>
+    </div>
+    <div class="sheet__group">
+      <p class="sheet__label" id="lang-l" data-i18n="menu_lang">Тіл</p>
+      <div class="seg" role="radiogroup" aria-labelledby="lang-l">
+        <button type="button" role="radio" class="seg__btn" data-lang-set="kk" aria-checked="true"><span>Қазақша</span></button>
+        <button type="button" role="radio" class="seg__btn" data-lang-set="ru" aria-checked="false"><span>Русский</span></button>
+      </div>
+    </div>
+    <div class="sheet__social" data-socials></div>
+  </div>
+</div>
+
+<main id="main">
+  <!-- HERO: the photograph from the lesson film, the words under it on the ground -->
+  <section class="hero-d" id="top" data-enter aria-labelledby="hero-h">
+    <div class="hero-d__media">
+      <picture>
+        <source media="(max-width: 639px)" srcset="media/hero-phone.jpg">
+        <img src="media/hero.jpg" alt="Дәулет Байдулла орындықта отырып домбыра тартып отыр" data-i18n-attr="alt:hero_alt" fetchpriority="high" width="2400" height="1350">
+      </picture>
+      <button class="hero-d__play" type="button" data-play data-i18n-attr="aria-label:hero_cta" aria-label="Тегін сабақты көру">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+      </button>
+    </div>
+    <div class="wrap hero-d__text">
+      <div class="hero-d__copy">
+        <p class="eyebrow" data-i18n="hero_eyebrow">Домбыра мектебі · Астана</p>
+        <h1 id="hero-h" data-i18n="hero_h1">Домбыра сабақтары Астанада</h1>
+        <p class="t-lead hero-d__lead" data-i18n="hero_lead">Төре домбыра мектебінен үйреніңіз. Алғашқы сабақты осы жерде тегін көріңіз.</p>
+      </div>
+      <div class="hero-d__actions">
+        <button class="btn btn--primary btn--hero" type="button" data-play>
+          <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span>
+          <span class="btn__stack"><span data-i18n="hero_cta">Тегін сабақты көру</span><small data-i18n="hero_ctaSmall">5:32 · тіркелусіз</small></span>
+        </button>
+        <button class="btn btn--secondary btn--wide-m" type="button" data-book><span data-i18n="hero_cta2">Алғашқы сабаққа тіркелу</span></button>
+        <a class="rating-chip" href="#reviews" data-link="twogisReviews-local">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span><b data-place="rating">5,0</b> <span data-i18n="hero_rating">2ГИС-те</span> · <span data-place="ratingCount">12</span> <span data-i18n="hero_ratings">бағалау</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FREE LESSON: the film's poster in a 16:9 frame; a click opens the player on this page -->
+  <section class="section-d" id="lesson" aria-labelledby="lesson-h" data-section="freeLesson">
+    <div class="wrap grid grid--top lesson">
+      <div class="lesson__media span-7">
+        <button class="poster" type="button" data-play data-i18n-attr="aria-label:lesson_play" aria-label="Сабақты бастау">
+          <img src="media/poster.jpg" alt="" width="1600" height="900" loading="lazy">
+          <span class="poster__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span>
+          <span class="poster__time" data-video-duration>5:32</span>
+          <span class="poster__resume" data-resume hidden></span>
+        </button>
+      </div>
+      <div class="lesson__copy span-5">
+        <p class="eyebrow" data-i18n="lesson_eyebrow">Онлайн · тегін</p>
+        <h2 id="lesson-h" data-i18n="lesson_h2">Тегін онлайн сабақ</h2>
+        <p class="muted" data-i18n="lesson_lead">5 минут 32 секунд. Тіркелусіз, осы сайттың ішінде көресіз.</p>
+        <ol class="steps">
+          <li><span class="steps__n">01</span><span><b data-i18n="lesson_i1">Домбыраның құрылысы</b><small data-i18n="lesson_i1s">Бас, мойын, шанақ, перне</small></span></li>
+          <li><span class="steps__n">02</span><span><b data-i18n="lesson_i2">Үйренудің 3 тәсілі</b><small data-i18n="lesson_i2s">Есту арқылы, нота, сандық тәсіл</small></span></li>
+          <li><span class="steps__n">03</span><span><b data-i18n="lesson_i3">Дұрыс ойнау техникасы</b><small data-i18n="lesson_i3s">Отыру, оң қол, сол қол</small></span></li>
+        </ol>
+        <p class="teacher"><span class="teacher__ava" aria-hidden="true"><img src="media/close.jpg" alt="" width="900" height="900" loading="lazy"></span><span><b>Дәулет Байдулла</b><small data-i18n="lesson_teacher">Домбырашы · 12 жылдық тәжірибе</small></span></p>
+        <button class="btn btn--primary" type="button" data-play>
+          <svg class="btn__glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg><span data-i18n="lesson_play">Сабақты бастау</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIRST LESSON: what it teaches; the button opens the booking frame on this page, the price is inside it -->
+  <section class="section-d section-d--alt" id="offline" aria-labelledby="offline-h" data-section="offline">
+    <div class="wrap grid grid--top offline">
+      <div class="offline__copy span-6">
+        <p class="eyebrow" data-i18n="offline_eyebrow">Офлайн · Астана</p>
+        <h2 id="offline-h" data-i18n="offline_h2">Алғашқы сабақ</h2>
+        <p class="t-lead offline__lead" data-i18n="offline_lead">Бұл сабақта сіз үйренесіз:</p>
+        <ul class="checks">
+          <li data-i18n="offline_i1">Домбыраны дұрыс ойнау техникасы</li>
+          <li data-i18n="offline_i2">Домбыра үйренудің 3 тәсілі</li>
+          <li data-i18n="offline_i3">«Еркем-ай» әнін ойнау</li>
+          <li data-i18n="offline_i4">«Ертұран» күйінің бейнесабағы және сандық нотасы</li>
+          <li data-i18n="offline_i5">Домбыраның дауысын қалай теңшейміз</li>
+        </ul>
+        <div class="btn-row">
+          <button class="btn btn--primary" type="button" data-book><span data-i18n="offline_cta">Алғашқы сабаққа тіркелу</span></button>
+        </div>
+      </div>
+      <div class="offline__pics span-6">
+        <figure class="ph ph--tall"><img src="media/play.jpg" alt="Дәулет домбыраның шанағын ұстап, оң қолмен қағыс көрсетіп отыр" data-i18n-attr="alt:offline_alt1" width="960" height="1152" loading="lazy"></figure>
+        <figure class="ph ph--sq"><img src="media/studio.jpg" alt="Сабақ өтетін бөлме: қамыс шашағы, гүл және домбыра ұстаған ұстаз" data-i18n-attr="alt:offline_alt2" width="1200" height="900" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS: the students' own words from 2GIS, as they wrote them -->
+  <section class="section-d" id="reviews" aria-labelledby="reviews-h" data-section="reviews">
+    <div class="wrap">
+      <div class="head-row">
+        <div>
+          <h2 id="reviews-h" data-i18n="reviews_h2">Шәкірттердің пікірлері</h2>
+        </div>
+        <div class="score">
+          <p class="score__n" data-place="rating">5,0</p>
+          <div>
+            <p class="stars" aria-hidden="true">★★★★★</p>
+            <p class="t-small muted"><span data-place="ratingCount">12</span> <span data-i18n="reviews_count">бағалау · 2ГИС</span></p>
+          </div>
+        </div>
+      </div>
+      <div class="reviews" data-reviews></div>
+      <p class="reviews__foot"><span class="t-small muted" data-i18n="reviews_orig" hidden></span>
+        <a class="link-arrow" href="https://2gis.kz/astana/firm/70000001119095523/tab/reviews" data-link="twogisReviews" target="_blank" rel="noopener noreferrer"><span data-i18n="reviews_all">Барлық пікірлер 2ГИС-те</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+      </p>
+    </div>
+  </section>
+
+  <!-- TARIFFS: prices as ruled rows -->
+  <section class="section-d section-d--alt" id="tariffs" aria-labelledby="tariffs-h" data-section="tariffs">
+    <div class="wrap grid grid--top">
+      <div class="span-4">
+        <h2 id="tariffs-h" data-i18n="tariffs_h2">Тарифтер</h2>
+        <p class="muted" data-i18n="tariffs_lead">Алдымен тегін бейнесабақты көріп, содан кейін алғашқы офлайн сабаққа келіңіз.</p>
+      </div>
+      <ul class="tariffs span-8" data-tariffs></ul>
+    </div>
+  </section>
+
+  <!-- VISIT: the city and the street, the way there in 2GIS -->
+  <section class="section-d" id="visit" aria-labelledby="visit-h" data-section="visit">
+    <div class="wrap grid grid--top visit">
+      <div class="visit__copy span-6">
+        <h2 id="visit-h" data-i18n="visit_h2">Мекенжай</h2>
+        <p class="visit__addr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg><span><span data-place="city">Астана</span>, <span data-place="street">Отырар көшесі, 4/3</span></span></p>
+        <a class="btn btn--secondary" href="https://2gis.kz/astana/firm/70000001119095523" data-link="twogis" target="_blank" rel="noopener noreferrer"><span class="gis-dot" aria-hidden="true"></span><span data-i18n="visit_route">2ГИС-те маршрут құру</span></a>
+      </div>
+      <figure class="ph ph--wide span-6"><img src="media/hero.jpg" alt="Сабақ бөлмесі: жылы жарық, қамыс шашағы және домбыра" data-i18n-attr="alt:visit_alt" width="2400" height="1350" loading="lazy"></figure>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <a class="brand" href="#top"><span class="brand__mark" aria-hidden="true"></span><span class="brand__name">Tore<span class="brand__dot">.</span>Dombyram</span></a>
+    <nav class="foot__links" aria-label="Footer">
+      <a href="#lesson" data-i18n="nav_lesson">Тегін сабақ</a>
+      <a href="#tariffs" data-i18n="nav_tariffs">Тарифтер</a>
+      <a href="#offline" data-i18n="nav_first">Алғашқы сабақ</a>
+      <a href="#visit" data-i18n="nav_address">Мекенжай</a>
+    </nav>
+    <div class="soc-list foot__soc" data-socials></div>
+    <p class="foot__legal t-small muted"><span>© 2026 Tore.Dombyram</span> <span data-i18n="footer_tm">Instagram, TikTok, WhatsApp және 2ГИС атаулары мен белгілері олардың иелеріне тиесілі.</span></p>
+  </div>
+</footer>
+
+<!-- phone bar: the free lesson and the booking frame, once the hero has scrolled away -->
+<nav class="actionbar-d" aria-label="Quick actions" data-actionbar hidden>
+  <button class="btn btn--primary" type="button" data-play><svg class="btn__glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg><span data-i18n="bar_lesson">Тегін сабақ</span></button>
+  <button class="btn btn--secondary" type="button" data-book><span data-i18n="bar_book">Тіркелу</span></button>
+</nav>
+
+<!-- THE BOOKING FRAME: the page stays behind it, blurred; what the first lesson gives, its price in small type, then WhatsApp -->
+<div class="book" id="book" hidden data-book-box>
+  <div class="book__scrim" data-book-close></div>
+  <div class="book__panel" role="dialog" aria-modal="true" aria-labelledby="book-h">
+    <button class="icon-btn book__x" type="button" data-book-close data-i18n-attr="aria-label:menu_close" aria-label="Жабу"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    <p class="eyebrow" data-i18n="offline_eyebrow">Офлайн · Астана</p>
+    <h2 class="book__h" id="book-h" data-i18n="offline_h2">Алғашқы сабақ</h2>
+    <p class="book__lead" data-i18n="offline_lead">Бұл сабақта сіз үйренесіз:</p>
+    <ul class="checks book__list">
+      <li data-i18n="offline_i1">Домбыраны дұрыс ойнау техникасы</li>
+      <li data-i18n="offline_i2">Домбыра үйренудің 3 тәсілі</li>
+      <li data-i18n="offline_i3">«Еркем-ай» әнін ойнау</li>
+      <li data-i18n="offline_i4">«Ертұран» күйінің бейнесабағы және сандық нотасы</li>
+      <li data-i18n="offline_i5">Домбыраның дауысын қалай теңшейміз</li>
+    </ul>
+    <p class="book__price"><span data-i18n="book_price">Алғашқы сабақтың бағасы:</span> <span data-price="first">2000 ₸</span></p>
+    <a class="btn btn--primary book__go" href="https://wa.me/77066224385" data-link="whatsappBook" target="_blank" rel="noopener noreferrer"><span data-i18n="book_cta">Тіркелу</span></a>
+    <p class="book__note"><img src="icons/whatsapp.svg" alt="" width="14" height="14"><span data-i18n="book_note">WhatsApp-та дайын хатпен ашылады</span></p>
+  </div>
+</div>
+
+<!-- THE PLAYER: the lesson plays here, inside the site -->
+<dialog class="player" data-player aria-labelledby="player-h">
+  <div class="player__top">
+    <p class="player__title" id="player-h"><span data-i18n="lesson_h2">Тегін онлайн сабақ</span><small>Дәулет Байдулла</small></p>
+    <button class="icon-btn icon-btn--dark" type="button" data-player-close data-i18n-attr="aria-label:player_close" aria-label="Жабу"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  </div>
+  <div class="player__stage" data-stage>
+    <video class="player__video" data-video preload="none" playsinline webkit-playsinline controlslist="nodownload noremoteplayback noplaybackrate" disablepictureinpicture disableremoteplayback poster="media/poster.jpg">
+      <source src="media/free-lesson.mp4" type="video/mp4">
+    </video>
+    <button class="player__big" type="button" data-toggle data-i18n-attr="aria-label:player_play" aria-label="Ойнату"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></button>
+    <span class="player__spin" aria-hidden="true" hidden></span>
+    <span class="player__flash" aria-hidden="true" data-flash></span>
+    <div class="player__bar" data-bar>
+      <div class="scrub" data-scrub role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="332" aria-valuenow="0" data-i18n-attr="aria-label:player_seek" aria-label="Уақыт">
+        <span class="scrub__buf" data-buf></span><span class="scrub__fill" data-fill></span><span class="scrub__knob" data-knob></span>
+        <span class="scrub__tip" data-tip hidden>0:00</span>
+      </div>
+      <div class="player__row">
+        <button class="pbtn" type="button" data-toggle data-i18n-attr="aria-label:player_play" aria-label="Ойнату"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4.5" width="4" height="15" rx="1"/><rect x="14" y="4.5" width="4" height="15" rx="1"/></svg></button>
+        <button class="pbtn" type="button" data-skip="-10" data-i18n-attr="aria-label:player_back" aria-label="10 секунд артқа"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg><em>10</em></button>
+        <button class="pbtn" type="button" data-skip="10" data-i18n-attr="aria-label:player_fwd" aria-label="10 секунд алға"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg><em>10</em></button>
+        <button class="pbtn" type="button" data-mute data-i18n-attr="aria-label:player_mute" aria-label="Дыбысты өшіру"><svg class="i-vol" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4.7a.7.7 0 0 0-1.2-.5L6.4 7.6A1.4 1.4 0 0 1 5.4 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.4a1.4 1.4 0 0 1 1 .4l3.4 3.4a.7.7 0 0 0 1.2-.5zM16 9a5 5 0 0 1 0 6m3.4 3.4a9 9 0 0 0 0-12.8"/></svg><svg class="i-muted" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4.7a.7.7 0 0 0-1.2-.5L6.4 7.6A1.4 1.4 0 0 1 5.4 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.4a1.4 1.4 0 0 1 1 .4l3.4 3.4a.7.7 0 0 0 1.2-.5zM22 9l-6 6m0-6 6 6"/></svg></button>
+        <input class="vol" type="range" min="0" max="1" step="0.05" value="1" data-vol data-i18n-attr="aria-label:player_volume" aria-label="Дыбыс деңгейі">
+        <span class="player__time"><span data-cur>0:00</span> / <span data-dur>5:32</span></span>
+        <span class="player__spacer"></span>
+        <button class="pbtn pbtn--text" type="button" data-speed data-i18n-attr="aria-label:player_speed" aria-label="Жылдамдық">1×</button>
+        <button class="pbtn" type="button" data-fs data-i18n-attr="aria-label:player_fs" aria-label="Толық экран"><svg class="i-max" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3m8 0h3a2 2 0 0 0 2-2v-3"/></svg><svg class="i-min" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3v3a2 2 0 0 1-2 2H3m18 0h-3a2 2 0 0 1-2-2V3M3 16h3a2 2 0 0 1 2 2v3m8 0v-3a2 2 0 0 1 2-2h3"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div class="player__after">
+    <p data-i18n="player_after">Ұнады ма? Алғашқы сабаққа келіңіз.</p>
+    <button class="btn btn--primary" type="button" data-book><span data-i18n="offline_cta">Алғашқы сабаққа тіркелу</span></button>
+  </div>
+</dialog>
+
+<script src="js/texts.js"></script>
+<script src="js/i18n.js"></script>
+<script type="module" src="js/app.js"></script>
+<script type="module" src="vendor/motion.js"></script>
+</body>
+</html>

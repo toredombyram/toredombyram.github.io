@@ -1,0 +1,4 @@
+dist/
+assets/
+.taste-skill/
+node_modules/
