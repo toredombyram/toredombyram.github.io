@@ -530,3 +530,55 @@ section p.muted { font-size: 17px; line-height: 1.6; }
 /* ---------------------------------------------------------------- the film: no saving, no dragging out */
 .player__video { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
 .player.is-poly { position: fixed; inset: 0; z-index: 100; }
+
+/* ================================================================ round 3: the dombra at the top, one big film, three languages */
+/* ---- hero: the dombra in points, the saying beside it (tablet and wider) or under it (phone) */
+.hero-d__media--art { background: #000; }
+.hero-d__media--art::before { z-index: 3; }
+.hero-d__fallback { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 55% 40%; }
+.dombra { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; display: block; opacity: 0; transition: opacity 1.2s var(--ease);
+  touch-action: pan-y; cursor: grab; }
+.dombra:active { cursor: grabbing; }
+.dombra.is-on { opacity: 1; }
+.hero-quote { position: absolute; z-index: 2; margin: 0; left: max(24px, calc((100% - 1200px) / 2 + 24px)); top: 50%; transform: translateY(-50%);
+  max-width: min(46%, 560px); color: #f6efe5; pointer-events: none; }
+.hero-quote blockquote { margin: 0; }
+.hero-quote p { font: 500 clamp(30px, 3.3vw, 52px)/1.12 var(--font-display); letter-spacing: -.015em; text-wrap: balance; text-shadow: 0 2px 24px rgb(0 0 0 / .6); }
+.hero-quote p::before { content: ""; display: block; width: 44px; height: 2px; background: #e0b067; margin-bottom: 22px; }
+.hero-quote__tr { margin-top: 14px; font: 500 16px/1.5 var(--font-text); color: rgb(246 239 229 / .72); max-width: 40ch; }
+.hero-quote__tr:empty { display: none; }
+@media (min-width: 768px) and (max-width: 1023px) { .hero-d__media--art { height: min(60vh, 620px); } }
+@media (max-width: 767px) {
+  .hero-d__media--art { height: auto; min-height: 0; display: flex; flex-direction: column; }
+  .hero-d__media--art .dombra, .hero-d__media--art .hero-d__fallback { position: relative; height: 56vh; height: 56svh; min-height: 300px; }
+  .hero-d__media--art .hero-d__fallback { position: absolute; top: 0; height: 56vh; height: 56svh; }
+  .hero-quote { position: static; transform: none; max-width: none; padding: 4px 20px 26px; }
+  .hero-quote p { font-size: clamp(24px, 6.6vw, 30px); }
+  .hero-quote p::before { margin-bottom: 14px; width: 36px; }
+  .hero-quote__tr { font-size: 15px; }
+}
+.btn--hero-book { height: 60px; padding: 0 30px; border-radius: 16px; font-size: 17px; align-self: flex-start; }
+@media (max-width: 1023px) { .btn--hero-book { width: 100%; } }
+
+/* ---- the free lesson: one wide film frame after the words */
+.lesson__head { max-width: 680px; margin-bottom: var(--s-6); }
+.lesson__head h2 { margin-bottom: var(--s-3); }
+.poster--big { border-radius: 28px; }
+.poster--big .poster__btn { width: 104px; height: 104px; }
+.poster--big .poster__btn svg { width: 36px; height: 36px; margin-left: 5px; }
+@media (max-width: 639px) { .poster--big { border-radius: 18px; } .poster--big .poster__btn { width: 72px; height: 72px; } .poster--big .poster__btn svg { width: 26px; height: 26px; } }
+.steps--row { margin: var(--s-6) 0 var(--s-5); }
+@media (min-width: 900px) {
+  .steps--row { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--s-6); }
+  .steps--row li:last-child { border-bottom: 0; }
+}
+.lesson .teacher { margin-bottom: 0; }
+.btn--watch .btn__glyph { width: 14px; height: 14px; }
+
+/* ---- three languages in the bar */
+.lang__btn { min-width: 40px; padding: 0 8px; }
+@media (max-width: 639px) { .lang__btn { min-width: 36px; padding: 0 6px; font-size: 11px; height: 34px; } }
+@media (max-width: 359px) { .topbar .lang { display: none; } }
+
+/* ---- the phone bar: one button, the booking */
+.actionbar-d { grid-template-columns: minmax(0, 1fr); }

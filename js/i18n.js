@@ -23,7 +23,7 @@ window.applyLang = function (lang) {
     var on = b.getAttribute('data-lang-set') === lang;
     b.setAttribute(b.getAttribute('role') === 'radio' ? 'aria-checked' : 'aria-pressed', on ? 'true' : 'false');
   });
-  var t = { kk: 'Tore.Dombyram: домбыра сабақтары Астанада', ru: 'Tore.Dombyram: уроки домбры в Астане' };
+  var t = { kk: 'Tore.Dombyram: домбыра тартуды үйреніңіз', ru: 'Tore.Dombyram: научитесь играть на домбре', en: 'Tore.Dombyram: learn to play the dombra' };
   document.title = t[lang] || t.kk;
 };
 window.applyLang(document.documentElement.getAttribute('data-lang') || 'kk');

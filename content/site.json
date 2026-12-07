@@ -7,7 +7,8 @@
     "whatsapp": "https://wa.me/77066224385",
     "whatsappText": {
       "kk": "Сәлеметсіз бе! Алғашқы сабаққа тіркелгім келеді.",
-      "ru": "Здравствуйте! Хочу записаться на первый урок."
+      "ru": "Здравствуйте! Хочу записаться на первый урок.",
+      "en": "Hello! I would like to book the first lesson."
     }
   },
   "look": {
@@ -15,7 +16,7 @@
     "accentLight": "#8a5a1c",
     "accentDark": "#e0b067",
     "showThemeSwitch": true,
-    "defaultLang": "kk"
+    "defaultLang": "en"
   },
   "sections": {
     "freeLesson": true,
@@ -34,11 +35,13 @@
       "id": "free",
       "name": {
         "kk": "Тегін онлайн сабақ",
-        "ru": "Бесплатный онлайн-урок"
+        "ru": "Бесплатный онлайн-урок",
+        "en": "Free online lesson"
       },
       "note": {
         "kk": "Осы сайттағы бейнесабақ, 5 минут 32 секунд",
-        "ru": "Видеоурок на этом сайте, 5 минут 32 секунды"
+        "ru": "Видеоурок на этом сайте, 5 минут 32 секунды",
+        "en": "Video lesson on this site, 5 minutes 32 seconds"
       },
       "price": 0,
       "priceOnRequest": false
@@ -47,11 +50,13 @@
       "id": "first",
       "name": {
         "kk": "Алғашқы сабақ",
-        "ru": "Первый урок"
+        "ru": "Первый урок",
+        "en": "First lesson"
       },
       "note": {
         "kk": "Техника, 3 тәсіл, «Еркем-ай», «Ертұран» күйі, домбыраны теңшеу",
-        "ru": "Техника, 3 способа, «Еркем-ай», кюй «Ертұран», настройка домбры"
+        "ru": "Техника, 3 способа, «Еркем-ай», кюй «Ертұран», настройка домбры",
+        "en": "Technique, 3 ways, “Erkem-ai”, the küi “Erturan”, tuning the dombra"
       },
       "price": 2000,
       "priceOnRequest": false
@@ -60,11 +65,13 @@
       "id": "course",
       "name": {
         "kk": "Тұрақты сабақтар",
-        "ru": "Регулярные занятия"
+        "ru": "Регулярные занятия",
+        "en": "Regular lessons"
       },
       "note": {
         "kk": "Бағасы мен кестесі жеке келісіледі",
-        "ru": "Цена и расписание обсуждаются лично"
+        "ru": "Цена и расписание обсуждаются лично",
+        "en": "Price and schedule are agreed in person"
       },
       "price": 0,
       "priceOnRequest": true
@@ -89,11 +96,13 @@
   "place": {
     "city": {
       "kk": "Астана",
-      "ru": "Астана"
+      "ru": "Астана",
+      "en": "Astana"
     },
     "street": {
       "kk": "Отырар көшесі, 4/3",
-      "ru": "улица Отырар, 4/3"
+      "ru": "улица Отырар, 4/3",
+      "en": "4/3 Otyrar Street"
     },
     "rating": "5,0",
     "ratingCount": 12

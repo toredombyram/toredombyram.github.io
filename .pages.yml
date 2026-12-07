@@ -25,12 +25,14 @@ content:
             fields:
               - { name: kk, label: Қазақша, type: string, required: true }
               - { name: ru, label: По-русски, type: string, required: true }
+              - { name: en, label: English, type: string }
           - name: note
             label: Описание
             type: object
             fields:
               - { name: kk, label: Қазақша, type: string }
               - { name: ru, label: По-русски, type: string }
+              - { name: en, label: English, type: string }
           - { name: price, label: "Цена в тенге (0 — бесплатно; цена первого урока видна только в окне записи)", type: number }
           - { name: priceOnRequest, label: "Цена по договорённости (вместо цены — «по договорённости»)", type: boolean }
       - name: reviews
@@ -53,12 +55,14 @@ content:
             fields:
               - { name: kk, label: Қазақша, type: string }
               - { name: ru, label: По-русски, type: string }
+              - { name: en, label: English, type: string }
           - name: street
             label: Улица и дом
             type: object
             fields:
               - { name: kk, label: Қазақша, type: string }
               - { name: ru, label: По-русски, type: string }
+              - { name: en, label: English, type: string }
           - { name: rating, label: "Оценка на 2ГИС (например, 5,0)", type: string }
           - { name: ratingCount, label: Число оценок на 2ГИС, type: number }
       - name: links
@@ -76,6 +80,7 @@ content:
             fields:
               - { name: kk, label: Қазақша, type: text }
               - { name: ru, label: По-русски, type: text }
+              - { name: en, label: English, type: text }
       - name: look
         label: Оформление
         type: object
@@ -87,16 +92,12 @@ content:
           - { name: accentLight, label: "Цвет кнопок, светлая тема (HEX, например #8a5a1c)", type: string, pattern: "^#[0-9a-fA-F]{6}$" }
           - { name: accentDark, label: "Цвет кнопок, тёмная тема (HEX, например #e0b067)", type: string, pattern: "^#[0-9a-fA-F]{6}$" }
           - { name: showThemeSwitch, label: Показывать переключатель темы в меню, type: boolean }
-          - name: defaultLang
-            label: Язык, если язык телефона другой
-            type: select
-            options: { values: [ { value: kk, label: Қазақша }, { value: ru, label: Русский } ] }
       - name: sections
         label: Какие разделы показывать
         type: object
         fields:
           - { name: freeLesson, label: Бесплатный урок, type: boolean }
-          - { name: offline, label: Первый офлайн-урок, type: boolean }
+          - { name: offline, label: Первый урок, type: boolean }
           - { name: reviews, label: Отзывы, type: boolean }
           - { name: tariffs, label: Тарифы, type: boolean }
           - { name: visit, label: Адрес, type: boolean }
@@ -109,7 +110,7 @@ content:
           - { name: duration, label: "Длительность (например, 5:32)", type: string }
 
   - name: texts
-    label: "Тексты сайта (қазақша / по-русски)"
+    label: "Тексты сайта (қазақша / по-русски / English)"
     type: file
     path: content/texts.json
     format: json
@@ -209,6 +210,8 @@ content:
           - { name: "book_note", label: "book_note", type: string }
           - { name: "bar_book", label: "bar_book", type: string }
           - { name: "footer_social", label: "footer_social", type: string }
+          - { name: "quote_tr", label: "quote_tr", type: string }
+          - { name: "teacher_name", label: "teacher_name", type: string }
       - name: ru
         label: По-русски
         type: object
@@ -304,3 +307,102 @@ content:
           - { name: "book_note", label: "book_note", type: string }
           - { name: "bar_book", label: "bar_book", type: string }
           - { name: "footer_social", label: "footer_social", type: string }
+          - { name: "quote_tr", label: "quote_tr", type: string }
+          - { name: "teacher_name", label: "teacher_name", type: string }
+      - name: en
+        label: English
+        type: object
+        fields:
+          - { name: "skip", label: "skip", type: string }
+          - { name: "nav_label", label: "nav_label", type: string }
+          - { name: "nav_lesson", label: "nav_lesson", type: string }
+          - { name: "nav_tariffs", label: "nav_tariffs", type: string }
+          - { name: "nav_address", label: "nav_address", type: string }
+          - { name: "menu_open", label: "menu_open", type: string }
+          - { name: "menu_close", label: "menu_close", type: string }
+          - { name: "menu_title", label: "menu_title", type: string }
+          - { name: "menu_theme", label: "menu_theme", type: string }
+          - { name: "menu_lang", label: "menu_lang", type: string }
+          - { name: "theme_auto", label: "theme_auto", type: string }
+          - { name: "theme_light", label: "theme_light", type: string }
+          - { name: "theme_dark", label: "theme_dark", type: string }
+          - { name: "hero_alt", label: "hero_alt", type: string }
+          - { name: "hero_eyebrow", label: "hero_eyebrow", type: string }
+          - { name: "hero_h1", label: "hero_h1", type: string }
+          - { name: "hero_lead", label: "hero_lead", type: text }
+          - { name: "hero_cta", label: "hero_cta", type: string }
+          - { name: "hero_ctaSmall", label: "hero_ctaSmall", type: string }
+          - { name: "hero_cta2", label: "hero_cta2", type: string }
+          - { name: "hero_rating", label: "hero_rating", type: string }
+          - { name: "hero_ratings", label: "hero_ratings", type: string }
+          - { name: "quote_tr", label: "quote_tr", type: string }
+          - { name: "lesson_eyebrow", label: "lesson_eyebrow", type: string }
+          - { name: "lesson_h2", label: "lesson_h2", type: string }
+          - { name: "lesson_lead", label: "lesson_lead", type: string }
+          - { name: "lesson_i1", label: "lesson_i1", type: string }
+          - { name: "lesson_i1s", label: "lesson_i1s", type: string }
+          - { name: "lesson_i2", label: "lesson_i2", type: string }
+          - { name: "lesson_i2s", label: "lesson_i2s", type: string }
+          - { name: "lesson_i3", label: "lesson_i3", type: string }
+          - { name: "lesson_i3s", label: "lesson_i3s", type: string }
+          - { name: "lesson_teacher", label: "lesson_teacher", type: string }
+          - { name: "lesson_play", label: "lesson_play", type: string }
+          - { name: "lesson_resume", label: "lesson_resume", type: string }
+          - { name: "offline_eyebrow", label: "offline_eyebrow", type: string }
+          - { name: "offline_h2", label: "offline_h2", type: string }
+          - { name: "offline_lead", label: "offline_lead", type: string }
+          - { name: "offline_i1", label: "offline_i1", type: string }
+          - { name: "offline_i2", label: "offline_i2", type: string }
+          - { name: "offline_i3", label: "offline_i3", type: string }
+          - { name: "offline_i4", label: "offline_i4", type: string }
+          - { name: "offline_i5", label: "offline_i5", type: string }
+          - { name: "offline_cta", label: "offline_cta", type: string }
+          - { name: "offline_alt1", label: "offline_alt1", type: string }
+          - { name: "offline_alt2", label: "offline_alt2", type: string }
+          - { name: "reviews_eyebrow", label: "reviews_eyebrow", type: string }
+          - { name: "reviews_h2", label: "reviews_h2", type: string }
+          - { name: "reviews_count", label: "reviews_count", type: string }
+          - { name: "reviews_all", label: "reviews_all", type: string }
+          - { name: "reviews_orig", label: "reviews_orig", type: string }
+          - { name: "reviews_visits", label: "reviews_visits", type: string }
+          - { name: "reviews_verified", label: "reviews_verified", type: string }
+          - { name: "reviews_stars", label: "reviews_stars", type: string }
+          - { name: "reviews_more", label: "reviews_more", type: string }
+          - { name: "reviews_less", label: "reviews_less", type: string }
+          - { name: "tariffs_eyebrow", label: "tariffs_eyebrow", type: string }
+          - { name: "tariffs_h2", label: "tariffs_h2", type: string }
+          - { name: "tariffs_lead", label: "tariffs_lead", type: string }
+          - { name: "tariffs_free", label: "tariffs_free", type: string }
+          - { name: "tariffs_ask", label: "tariffs_ask", type: string }
+          - { name: "tariffs_watch", label: "tariffs_watch", type: string }
+          - { name: "tariffs_book", label: "tariffs_book", type: string }
+          - { name: "tariffs_askBtn", label: "tariffs_askBtn", type: string }
+          - { name: "visit_h2", label: "visit_h2", type: string }
+          - { name: "visit_route", label: "visit_route", type: string }
+          - { name: "visit_alt", label: "visit_alt", type: string }
+          - { name: "social_instagram", label: "social_instagram", type: string }
+          - { name: "social_tiktok", label: "social_tiktok", type: string }
+          - { name: "social_twogis", label: "social_twogis", type: string }
+          - { name: "social_whatsapp", label: "social_whatsapp", type: string }
+          - { name: "bar_lesson", label: "bar_lesson", type: string }
+          - { name: "footer_tm", label: "footer_tm", type: text }
+          - { name: "player_close", label: "player_close", type: string }
+          - { name: "player_play", label: "player_play", type: string }
+          - { name: "player_pause", label: "player_pause", type: string }
+          - { name: "player_back", label: "player_back", type: string }
+          - { name: "player_fwd", label: "player_fwd", type: string }
+          - { name: "player_mute", label: "player_mute", type: string }
+          - { name: "player_unmute", label: "player_unmute", type: string }
+          - { name: "player_volume", label: "player_volume", type: string }
+          - { name: "player_seek", label: "player_seek", type: string }
+          - { name: "player_speed", label: "player_speed", type: string }
+          - { name: "player_fs", label: "player_fs", type: string }
+          - { name: "player_after", label: "player_after", type: string }
+          - { name: "player_error", label: "player_error", type: string }
+          - { name: "nav_first", label: "nav_first", type: string }
+          - { name: "book_price", label: "book_price", type: string }
+          - { name: "book_cta", label: "book_cta", type: string }
+          - { name: "book_note", label: "book_note", type: string }
+          - { name: "bar_book", label: "bar_book", type: string }
+          - { name: "footer_social", label: "footer_social", type: string }
+          - { name: "teacher_name", label: "teacher_name", type: string }

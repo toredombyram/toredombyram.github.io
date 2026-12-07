@@ -13,17 +13,18 @@
   if (look.accentLight) html.style.setProperty('--accent-light', look.accentLight);
   if (look.accentDark) html.style.setProperty('--accent-dark', look.accentDark);
 
-  /* language: the visitor's choice, else the phone's language (Kazakh or Russian), else the default */
+  /* language: the visitor's choice, else the phone's language (Kazakh, Russian or English); anyone else reads English */
   var lang = store('td-lang');
-  if (lang !== 'kk' && lang !== 'ru') {
+  if (lang !== 'kk' && lang !== 'ru' && lang !== 'en') {
     lang = null;
     var list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
     for (var i = 0; i < list.length && !lang; i++) {
       var l = String(list[i]).toLowerCase();
       if (l.indexOf('kk') === 0 || l.indexOf('kz') === 0) lang = 'kk';
       else if (l.indexOf('ru') === 0) lang = 'ru';
+      else if (l.indexOf('en') === 0) lang = 'en';
     }
-    if (!lang) lang = look.defaultLang === 'ru' ? 'ru' : 'kk';
+    if (!lang) lang = 'en';
   }
   html.setAttribute('lang', lang);
   html.setAttribute('data-lang', lang);

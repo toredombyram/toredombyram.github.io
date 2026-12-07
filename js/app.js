@@ -73,7 +73,7 @@ function renderReviews() {
   const box = $('[data-reviews]');
   if (!box) return;
   box.textContent = '';
-  const fmt = new Intl.DateTimeFormat(lang() === 'ru' ? 'ru-RU' : 'kk-KZ', { day: 'numeric', month: 'long', year: 'numeric' });
+  const fmt = new Intl.DateTimeFormat({ ru: 'ru-RU', en: 'en-GB' }[lang()] || 'kk-KZ', { day: 'numeric', month: 'long', year: 'numeric' });
   for (const r of SITE.reviews || []) {
     const card = el('article', 'review');
     const head = el('div', 'review__head');
@@ -113,8 +113,14 @@ function renderTariffs() {
     const price = el('p', 'tariff__price', x.price === 0 ? t('tariffs_free') : (x.price == null ? t('tariffs_ask') : ''));
     let act;
     if (x.id === 'free') {
-      act = el('button', 'btn btn--secondary btn--sm', t('tariffs_watch'));
+      /* the page's second (and last) way into the film: small, quiet, with a play mark */
+      act = el('button', 'btn btn--secondary btn--sm btn--watch');
       act.type = 'button';
+      const ic = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      ic.setAttribute('viewBox', '0 0 24 24'); ic.setAttribute('aria-hidden', 'true'); ic.classList.add('btn__glyph');
+      const tri = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+      tri.setAttribute('d', 'M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z');
+      ic.append(tri); act.append(ic, el('span', null, t('tariffs_watch')));
       act.addEventListener('click', () => player.open());
     } else if (x.id === 'first') {
       act = el('button', 'btn btn--primary btn--sm', t('tariffs_book'));
@@ -170,7 +176,7 @@ function renderAll() {
 
 /* ------------------------------------------------------------ language and theme */
 function setLang(l) {
-  if (l !== 'kk' && l !== 'ru') return;
+  if (!['kk', 'ru', 'en'].includes(l)) return;
   save('td-lang', l);
   window.applyLang(l);
   renderAll();
