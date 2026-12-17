@@ -617,8 +617,8 @@ section p.muted { font-size: 17px; line-height: 1.6; }
   font: 600 18px/1 var(--font-text); color: #fbf1de; background: rgb(246 236 220 / .08); border: 1px solid rgb(246 236 220 / .28); border-radius: 4px;
   transition: background .2s var(--ease), border-color .2s var(--ease), transform .2s var(--ease), color .2s var(--ease); }
 .gate__code { flex: none; width: 44px; font-size: 12px; font-weight: 700; letter-spacing: .1em; color: #e0b067; }
-.gate__btn:hover { background: #e0b067; border-color: #e0b067; color: #1a120a; transform: translateY(-1px); }
-.gate__btn:hover .gate__code { color: #1a120a; }
+@media (hover: hover) { .gate__btn:hover { background: #e0b067; border-color: #e0b067; color: #1a120a; transform: translateY(-1px); }
+.gate__btn:hover .gate__code { color: #1a120a; } }
 .gate__btn:focus-visible { outline: 2px solid #e0b067; outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { .gate__panel, .gate__scrim, .gate__btn { transition: none; } }
 @media (max-height: 520px) { .gate__panel { aspect-ratio: auto; } }
