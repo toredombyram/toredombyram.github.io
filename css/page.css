@@ -541,13 +541,13 @@ section p.muted { font-size: 17px; line-height: 1.6; }
   top: calc(var(--nav) + 16px); bottom: 36px; height: calc(100% - var(--nav) - 52px); width: auto; aspect-ratio: 715 / 1280;
   object-fit: cover; object-position: 50% 0; border-radius: 999px 999px 28px 28px;
   box-shadow: 0 40px 90px -30px rgb(0 0 0 / .8), 0 0 0 1px rgb(255 228 180 / .12); }
-.hero-quote { position: absolute; z-index: 2; margin: 0; left: max(24px, calc((100% - 1200px) / 2 + 24px)); top: calc(50% + var(--nav) / 2); transform: translateY(-50%); max-width: min(48%, 560px); pointer-events: none; }
+.hero-quote { position: absolute; z-index: 2; margin: 0; left: max(24px, calc((100% - 1200px) / 2 + 24px)); top: calc(50% + var(--nav) / 2); transform: translateY(-50%); max-width: min(54%, 700px); pointer-events: none; }
 .hero-quote blockquote { margin: 0; }
 .hero-quote p { text-wrap: balance; }
 .hero-quote p::before { content: ""; display: block; }
 .hero-quote__tr:empty { display: none; }
-.hero-quote p { font: italic 500 clamp(28px, 2.6vw, 40px)/1.22 "Cormorant Garamond", var(--font-display); letter-spacing: 0; text-shadow: none; color: #f6ecdc; }
-.hero-quote p::before { width: 36px; height: 1px; background: #e0b067; margin-bottom: 20px; opacity: .9; }
+.hero-quote p { font: italic 600 clamp(36px, 4.1vw, 62px)/1.12 "Cormorant Garamond", var(--font-display); letter-spacing: .005em; text-shadow: 0 2px 28px rgb(18 12 6 / .55); color: #fbf1de; }
+.hero-quote p::before { width: 56px; height: 2px; background: #e0b067; margin-bottom: 20px; opacity: .9; }
 .hero-quote__tr { margin-top: 16px; font: 500 15px/1.55 var(--font-text); color: rgb(246 236 220 / .62); max-width: 38ch; }
 @media (min-width: 768px) and (max-width: 1023px) {
   .hero-d__media--yurt { height: min(66vh, 640px); min-height: 480px; }
@@ -560,7 +560,7 @@ section p.muted { font-size: 17px; line-height: 1.6; }
   .hero-d__media--yurt .yurt__photo { inset: 0; width: 100%; height: 100%; aspect-ratio: auto; object-position: 50% 16%; border-radius: 0; box-shadow: none; z-index: -2; }
   .hero-d__media--yurt::after { background: linear-gradient(180deg, transparent 38%, rgb(15 11 8 / .55) 62%, rgb(15 11 8 / .92) 100%); }
   .hero-quote { position: absolute; left: 22px; right: 22px; bottom: 26px; top: auto; transform: none; max-width: none; padding: 0; }
-  .hero-quote p { font-size: clamp(25px, 7vw, 30px); }
+  .hero-quote p { font-size: clamp(32px, 9vw, 42px); }
   .hero-quote p::before { margin-bottom: 14px; width: 30px; }
   .hero-quote__tr { font-size: 14px; margin-top: 10px; }
 }
@@ -589,3 +589,36 @@ section p.muted { font-size: 17px; line-height: 1.6; }
 
 /* ---- the phone bar: one button, the booking */
 .actionbar-d { grid-template-columns: minmax(0, 1fr); }
+
+/* ---------------------------------------------------------------- language gate (first visit) */
+.gate { position: fixed; inset: 0; z-index: 120; display: grid; place-items: center; padding: 16px; }
+.gate[hidden] { display: none; }
+.gate__scrim { position: absolute; inset: 0; background: rgb(18 14 11 / .5); opacity: 0; transition: opacity .35s var(--ease);
+  -webkit-backdrop-filter: blur(18px) saturate(1.15); backdrop-filter: blur(18px) saturate(1.15); }
+.gate__panel { position: relative; width: min(400px, 100%); aspect-ratio: 1 / 1; max-height: 100%; min-height: 360px; box-sizing: border-box;
+  display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 30px 28px; text-align: center; color: #f6ecdc;
+  background: rgb(246 236 220 / .10); border: 1px solid rgb(246 236 220 / .30); border-radius: 6px;
+  -webkit-backdrop-filter: blur(26px) saturate(1.2); backdrop-filter: blur(26px) saturate(1.2);
+  box-shadow: 0 40px 100px -30px rgb(0 0 0 / .6), inset 0 0 0 7px rgb(18 14 11 / .08), inset 0 0 0 8px rgb(224 176 103 / .35);
+  opacity: 0; transform: translateY(16px) scale(.97); transition: opacity .35s var(--ease), transform .4s var(--ease); }
+.gate.is-open .gate__scrim { opacity: 1; }
+.gate.is-open .gate__panel { opacity: 1; transform: none; }
+.gate__corner { position: absolute; width: 16px; height: 16px; border: 0 solid #e0b067; }
+.gate__corner--tl { top: 14px; left: 14px; border-top-width: 2px; border-left-width: 2px; }
+.gate__corner--tr { top: 14px; right: 14px; border-top-width: 2px; border-right-width: 2px; }
+.gate__corner--bl { bottom: 14px; left: 14px; border-bottom-width: 2px; border-left-width: 2px; }
+.gate__corner--br { bottom: 14px; right: 14px; border-bottom-width: 2px; border-right-width: 2px; }
+.gate__brand { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 18px; font: 700 15px/1 var(--font-text); letter-spacing: .04em; color: #f6ecdc; }
+.gate__brand .brand__dot { color: #e0b067; }
+.gate__h { margin: 0; font: italic 600 clamp(32px, 8vw, 40px)/1.1 "Cormorant Garamond", var(--font-display); color: #fbf1de; }
+.gate__sub { margin: 8px 0 22px; font: 500 14px/1.4 var(--font-text); color: rgb(246 236 220 / .72); }
+.gate__list { display: grid; gap: 10px; width: 100%; }
+.gate__btn { display: flex; align-items: center; gap: 14px; width: 100%; height: 54px; padding: 0 18px; cursor: pointer; text-align: left;
+  font: 600 18px/1 var(--font-text); color: #fbf1de; background: rgb(246 236 220 / .08); border: 1px solid rgb(246 236 220 / .28); border-radius: 4px;
+  transition: background .2s var(--ease), border-color .2s var(--ease), transform .2s var(--ease), color .2s var(--ease); }
+.gate__code { flex: none; width: 44px; font-size: 12px; font-weight: 700; letter-spacing: .1em; color: #e0b067; }
+.gate__btn:hover { background: #e0b067; border-color: #e0b067; color: #1a120a; transform: translateY(-1px); }
+.gate__btn:hover .gate__code { color: #1a120a; }
+.gate__btn:focus-visible { outline: 2px solid #e0b067; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .gate__panel, .gate__scrim, .gate__btn { transition: none; } }
+@media (max-height: 520px) { .gate__panel { aspect-ratio: auto; } }

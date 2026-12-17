@@ -237,6 +237,23 @@
   <button class="btn btn--primary" type="button" data-book><span data-i18n="bar_book">Тіркелу</span></button>
 </nav>
 
+<!-- THE LANGUAGE GATE: first visit only. The page stays behind it, blurred; no close button, a language has to be chosen -->
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-h" hidden data-gate>
+  <div class="gate__scrim"></div>
+  <div class="gate__panel">
+    <span class="gate__corner gate__corner--tl" aria-hidden="true"></span><span class="gate__corner gate__corner--tr" aria-hidden="true"></span>
+    <span class="gate__corner gate__corner--bl" aria-hidden="true"></span><span class="gate__corner gate__corner--br" aria-hidden="true"></span>
+    <p class="gate__brand"><span class="brand__mark" aria-hidden="true"></span>Tore<span class="brand__dot">.</span>Dombyram</p>
+    <h2 class="gate__h" id="gate-h">Тілді таңдаңыз</h2>
+    <p class="gate__sub">Выберите язык <span aria-hidden="true">·</span> Choose language</p>
+    <div class="gate__list">
+      <button class="gate__btn" type="button" data-gate-lang="kk" lang="kk"><span class="gate__code">ҚАЗ</span><span class="gate__name">Қазақша</span></button>
+      <button class="gate__btn" type="button" data-gate-lang="ru" lang="ru"><span class="gate__code">РУС</span><span class="gate__name">Русский</span></button>
+      <button class="gate__btn" type="button" data-gate-lang="en" lang="en"><span class="gate__code">ENG</span><span class="gate__name">English</span></button>
+    </div>
+  </div>
+</div>
+
 <!-- THE BOOKING FRAME: the page stays behind it, blurred; what the first lesson gives, its price in small type, then WhatsApp -->
 <div class="book" id="book" hidden data-book-box>
   <div class="book__scrim" data-book-close></div>
@@ -253,7 +270,7 @@
       <li data-i18n="offline_i5">Домбыраның дауысын қалай теңшейміз</li>
     </ul>
     <p class="book__price"><span data-i18n="book_price">Алғашқы сабақтың бағасы:</span> <span data-price="first">2000 ₸</span></p>
-    <a class="btn btn--primary book__go" href="https://wa.me/77066224385" data-link="whatsappBook" target="_blank" rel="noopener noreferrer"><span data-i18n="book_cta">Тіркелу</span></a>
+    <a class="btn btn--primary book__go" href="https://wa.me/77472524385" data-link="whatsappBook" target="_blank" rel="noopener noreferrer"><span data-i18n="book_cta">Тіркелу</span></a>
     <p class="book__note"><img src="icons/whatsapp.svg" alt="" width="14" height="14"><span data-i18n="book_note">WhatsApp-та дайын хатпен ашылады</span></p>
   </div>
 </div>

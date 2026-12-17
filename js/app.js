@@ -34,7 +34,7 @@ const money = (n) => n.toLocaleString('ru-RU').replace(/ /g, ' ') + ' ₸';
 
 /* ------------------------------------------------------------ content */
 function waBookUrl() {
-  const base = safeUrl(SITE.links?.whatsapp) || 'https://wa.me/77066224385';
+  const base = safeUrl(SITE.links?.whatsapp) || 'https://wa.me/77472524385';
   const u = new URL(base);
   const text = pick(SITE.links?.whatsappText);
   if (text) u.searchParams.set('text', text);
@@ -139,7 +139,7 @@ const SOCIAL = [
   { key: 'instagram', name: 'Instagram', handle: '@tore.dombyram', icon: 'icons/instagram.svg' },
   { key: 'tiktok', name: 'TikTok', handle: '@tore.dombyramm', icon: 'icons/tiktok.svg' },
   { key: 'twogis', name: '2ГИС', handle: 'Tore.Dombyram', icon: null },
-  { key: 'whatsapp', name: 'WhatsApp', handle: '+7 706 622 43 85', icon: 'icons/whatsapp.svg' }
+  { key: 'whatsapp', name: 'WhatsApp', handle: '+7 747 252 43 85', icon: 'icons/whatsapp.svg' }
 ];
 function renderSocials() {
   $$('[data-socials]').forEach((box) => {
@@ -244,6 +244,28 @@ if (bar && heroActions && 'IntersectionObserver' in window) {
     bar.classList.toggle('is-on', !e.isIntersecting && e.boundingClientRect.top < 0);
   }).observe(heroActions);
 }
+
+/* ------------------------------------------------------------ language gate: first visit only, the page blurred behind it */
+(function () {
+  const gate = $('[data-gate]');
+  if (!gate || read('td-lang')) return;
+  const behind = [...document.body.children].filter((n) => n !== gate && n.tagName !== 'SCRIPT');
+  behind.forEach((n) => n.setAttribute('inert', ''));
+  gate.hidden = false;
+  document.body.classList.add('no-scroll');
+  requestAnimationFrame(() => requestAnimationFrame(() => gate.classList.add('is-open')));
+  const first = $('[data-gate-lang="' + lang() + '"]', gate) || $('[data-gate-lang]', gate);
+  setTimeout(() => first.focus({ preventScroll: true }), 120);
+  function done(l) {
+    setLang(l);
+    behind.forEach((n) => n.removeAttribute('inert'));
+    document.body.classList.remove('no-scroll');
+    gate.classList.remove('is-open');
+    setTimeout(() => { gate.hidden = true; }, reducedMotion.matches ? 0 : 320);
+  }
+  $$('[data-gate-lang]', gate).forEach((b) => b.addEventListener('click', () => done(b.dataset.gateLang)));
+  gate.addEventListener('keydown', (e) => { if (e.key === 'Tab') trapTab(e, $('.gate__panel', gate)); });
+})();
 
 /* ------------------------------------------------------------ booking frame: the page blurred behind it */
 const book = (() => {
